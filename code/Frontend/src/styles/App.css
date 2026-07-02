@@ -1,0 +1,5 @@
+/* App shell — left-aligned layout (no CRA centering) */
+.App {
+  min-height: 100vh;
+  text-align: left;
+}
